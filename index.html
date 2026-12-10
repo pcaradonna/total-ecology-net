@@ -197,7 +197,9 @@
   <footer>total-ecology.net</footer>
 
   <script>
-    const SHOW_NETWORK = Math.random() < 0.5;
+    const _visits = parseInt(localStorage.getItem('te_visits') || '0') + 1;
+    localStorage.setItem('te_visits', _visits);
+    const SHOW_NETWORK = _visits <= 3 || Math.random() < 0.5;
   </script>
 
   <!-- ── Bouncing logo script ── -->
