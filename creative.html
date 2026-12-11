@@ -451,6 +451,30 @@
         <div class="tile-label">Dynamic Time Ecological Network</div>
       </div>
 
+      <!-- Catalina Industries -->
+      <div class="design-tile" id="entry-catalina-industries" role="button" tabindex="0" aria-label="Open Catalina Industries: Cultivating Curiosity &amp; Slow Ecology">
+        <div class="tile-img" style="padding: 0;">
+          <img src="assets/creative/catalina-industries-holiday-2026/catalina-holiday-shirt-front.jpeg" alt="Catalina Industries — shirt front">
+        </div>
+        <div class="tile-label">Catalina Industries: Cultivating Curiosity &amp; Slow Ecology</div>
+      </div>
+
+      <!-- Ecological Constellation -->
+      <div class="design-tile" id="entry-ecological-constellation" role="button" tabindex="0" aria-label="Open Ecological Constellation">
+        <div class="tile-img" style="padding: 0;">
+          <img src="assets/creative/ecological-constellation-v1/ecological-constellation-v1.jpeg" alt="Ecological Constellation — shirt">
+        </div>
+        <div class="tile-label">Ecological Constellation</div>
+      </div>
+
+      <!-- Simulate the Future -->
+      <div class="design-tile" id="entry-simulate-the-future" role="button" tabindex="0" aria-label="Open Simulate the Future">
+        <div class="tile-img" style="padding: 0;">
+          <img src="assets/creative/simulate-the-future/IMG_7969.jpeg" alt="Simulate the Future — shirt front">
+        </div>
+        <div class="tile-label">Simulate the Future</div>
+      </div>
+
       <!-- Zine Workshop -->
       <div class="design-tile" id="entry-zine-workshop" role="button" tabindex="0" aria-label="Open Department of Creative Inquiry — Ecology Zine Workshop">
         <div class="tile-img" style="padding: 0;">
@@ -689,6 +713,63 @@
     </div>
   </div>
 
+  <!-- Catalina Industries Modal -->
+  <div class="modal-backdrop" id="modal-catalina-industries" role="dialog" aria-modal="true">
+    <button class="modal-close modal-close-btn">close</button>
+    <div class="modal-content">
+      <div class="modal-images">
+        <img src="assets/creative/catalina-industries-holiday-2026/catalina-holiday-shirt-front.jpeg" alt="Catalina Industries — shirt front">
+        <img src="assets/creative/catalina-industries-holiday-2026/catalina-holiday-shirt-back.jpeg" alt="Catalina Industries — shirt back">
+      </div>
+      <div class="modal-title">Catalina Industries: Cultivating Curiosity &amp; Slow Ecology</div>
+      <div class="modal-body">
+        <p>Up in the Santa Catalina Mountains, we've set up a temperature experiment to study the effects of climate change on the solitary bee, <em>Osmia ribifloris</em>, as well as its interactions with its host plant, manzanita.</p>
+        <br>
+        <p>These solitary bees nest in dead wood in old stumps and trees, and they readily accept our artificial nests constructed out of blocks of wood. After they've constructed their nests, we relocate some of them into our temperature experiment nearby. The experiment is simple: by painting nest boxes black, we can increase the temperature experienced by the bees as they grow and develop; by painting them white, we can cool them down. The warming treatment simulates the climate change future of about 30–75 years; the cooling treatment sends them back in time to the 1950s or so.</p>
+        <br>
+        <p>This project has had us doing a lot of construction and building. We call this enterprise "Catalina Industries".</p>
+        <br>
+        <p>We made this as a celebration of the publication of two editorial essays on the practice of ecology: <em>Cultivating Curiosity</em> (CaraDonna et al. 2025) and <em>Slow Ecology</em> (Dorian et al. 2026). We've also been inspired by Norman Maclean's prose in "A River Runs Through It" and Brian Eno and Peter Schmidt's "Oblique Strategies". Give them all a read and ponder your practice.</p>
+        <br>
+        <p>(This is also the official "Catalina Industries" 2026 Holiday Shirt.)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ecological Constellation Modal -->
+  <div class="modal-backdrop" id="modal-ecological-constellation" role="dialog" aria-modal="true">
+    <button class="modal-close modal-close-btn">close</button>
+    <div class="modal-content">
+      <div class="modal-images">
+        <img src="assets/creative/ecological-constellation-v1/ecological-constellation-v1.jpeg" alt="Ecological Constellation — shirt">
+        <img src="assets/creative/ecological-constellation-v1/ecological-constellation-wip.png" alt="Ecological Constellation — original drawing">
+      </div>
+      <div class="modal-title">Ecological Constellation</div>
+      <div class="modal-body">
+        <p>A snapshot of nature, rendered as a star chart.</p>
+        <br>
+        <p>On 16–17 July 2021, at 38°57.30 N, 106°59.20 W, 2900 m — in the meadows around Gothic, Colorado — we documented who was interacting with whom. Each star is a species; each line is an observed interaction between a bumble bee and a flowering plant.</p>
+        <br>
+        <p>The result is an ecological constellation: a portrait of a community at a single moment in time.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Simulate the Future Modal -->
+  <div class="modal-backdrop" id="modal-simulate-the-future" role="dialog" aria-modal="true">
+    <button class="modal-close modal-close-btn">close</button>
+    <div class="modal-content">
+      <div class="modal-images">
+        <img src="assets/creative/simulate-the-future/IMG_7969.jpeg" alt="Simulate the Future — shirt front">
+        <img src="assets/creative/simulate-the-future/IMG_7140.jpeg" alt="Simulate the Future — shirt back">
+      </div>
+      <div class="modal-title">Simulate the Future</div>
+      <div class="modal-body">
+        <p>An ecological experiment to advance the timing of spring snowmelt consistent with projected climate change conditions at the Rocky Mountain Biological Laboratory. Within the context of this simulated future, plants are intensely studied to understand the consequences for their ecology and evolution.</p>
+      </div>
+    </div>
+  </div>
+
   <!-- Network full-screen overlay -->
   <div id="network-overlay">
     <button id="net-close">close</button>
@@ -705,7 +786,10 @@
 
   <script>
     const pairs = [
-      { entry: 'entry-zine-workshop',      modal: 'modal-zine-workshop'      },
+      { entry: 'entry-catalina-industries',     modal: 'modal-catalina-industries'     },
+      { entry: 'entry-ecological-constellation', modal: 'modal-ecological-constellation' },
+      { entry: 'entry-simulate-the-future',     modal: 'modal-simulate-the-future'     },
+      { entry: 'entry-zine-workshop',           modal: 'modal-zine-workshop'           },
       { entry: 'entry-pollinator-garden', modal: 'modal-pollinator-garden' },
       { entry: 'entry-linum',             modal: 'modal-linum'             },
       { entry: 'entry-bee-diet',          modal: 'modal-bee-diet'          },
