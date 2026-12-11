@@ -12,8 +12,8 @@ The Art/Science Exchange has been supported by the National Science Foundation (
 
 ## Artists
 
-- [Jessica Chappe](https://jessicachappe.com) (2026)
-- [Mark Dorf](https://markdorf.com) (2014, 2021, 2023)
+- [Jessica Chappe](https://www.jessicachappe.com/) (2026)
+- [Mark Dorf](https://mdorf.com/) (2014, 2021, 2023)
 - [Eliza Collin](https://elizacollin.com/) (2025, 2026)
 - [Patricia Wolf](https://patriciawolf.bandcamp.com/) (2024)
 - [Cassandra Croft](https://cassandracroft.com/) (2024)

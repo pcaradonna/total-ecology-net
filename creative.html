@@ -222,9 +222,9 @@
     /* ── Design grid ── */
     .design-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr 1fr 1fr;
       gap: 3rem;
-      max-width: 680px;
+      max-width: 1000px;
       margin: 0 auto;
     }
 
@@ -419,6 +419,10 @@
       display: block;
     }
 
+    @media (max-width: 720px) {
+      .design-grid { grid-template-columns: 1fr 1fr; }
+    }
+
     @media (max-width: 540px) {
       .design-grid   { grid-template-columns: 1fr; }
       .modal-images  { grid-template-columns: 1fr; }
@@ -452,16 +456,16 @@
       </div>
 
       <!-- Catalina Industries -->
-      <div class="design-tile" id="entry-catalina-industries" role="button" tabindex="0" aria-label="Open Catalina Industries: Cultivating Curiosity &amp; Slow Ecology">
-        <div class="tile-img" style="padding: 0;">
+      <div class="design-tile" id="entry-catalina-industries" role="button" tabindex="0" aria-label="Open Cultivating Curiosity">
+        <div class="tile-img" style="padding: 5%;">
           <img src="assets/creative/catalina-industries-holiday-2026/catalina-holiday-shirt-front.jpeg" alt="Catalina Industries — shirt front">
         </div>
-        <div class="tile-label">Catalina Industries: Cultivating Curiosity &amp; Slow Ecology</div>
+        <div class="tile-label">Cultivating Curiosity</div>
       </div>
 
       <!-- Ecological Constellation -->
       <div class="design-tile" id="entry-ecological-constellation" role="button" tabindex="0" aria-label="Open Ecological Constellation">
-        <div class="tile-img" style="padding: 0;">
+        <div class="tile-img" style="padding: 5%;">
           <img src="assets/creative/ecological-constellation-v1/ecological-constellation-v1.jpeg" alt="Ecological Constellation — shirt">
         </div>
         <div class="tile-label">Ecological Constellation</div>
@@ -469,7 +473,7 @@
 
       <!-- Simulate the Future -->
       <div class="design-tile" id="entry-simulate-the-future" role="button" tabindex="0" aria-label="Open Simulate the Future">
-        <div class="tile-img" style="padding: 0;">
+        <div class="tile-img" style="padding: 5%;">
           <img src="assets/creative/simulate-the-future/IMG_7969.jpeg" alt="Simulate the Future — shirt front">
         </div>
         <div class="tile-label">Simulate the Future</div>
@@ -595,6 +599,10 @@
       <div class="modal-images" style="grid-template-columns: 1fr; max-width: 520px;">
         <img src="assets/creative/yarrow-patricia-wolf/yarrow casette patricia wolf.jpg" alt="Yarrow — cassette">
       </div>
+      <div class="modal-images" style="margin-bottom: 2rem;">
+        <img src="assets/creative/yarrow-patricia-wolf/FBC2EC23-7E63-4B8D-B662-FA157248F352_1_105_c.jpeg" alt="Patricia Wolf recording in the field">
+        <img src="assets/creative/yarrow-patricia-wolf/7924C6F0-AB75-4947-BA33-6B022233514F_1_105_c.jpeg" alt="Field recording in the mountains">
+      </div>
       <div class="modal-title">Music To Watch Seeds Grow By 009: Patricia Wolf (Yarrow)</div>
       <a class="modal-sold-out modal-inquire" href="https://patriciawolf.bandcamp.com/album/music-to-watch-seeds-grow-by-009-patricia-wolf-yarrow" target="_blank" rel="noopener">listen to album</a>
       <div class="modal-body">
@@ -605,6 +613,10 @@
         <p>"With this music, I hope to inspire others to slow down, appreciate plants and admire their remarkable fortitude and resilience. With such appreciation, I hope this further inspires us to protect and conserve these photosynthesizing wonders and their ecosystems for as long as the earth will hold them." — Patricia Wolf</p>
         <br>
         <p>This work was supported by the Art-Science Exchange Project at the Rocky Mountain Biological Laboratory (National Science Foundation Grant DEB-2337426).</p>
+      </div>
+      <div class="modal-images" style="margin-top: 2rem;">
+        <img src="assets/creative/yarrow-patricia-wolf/3BF02696-54EE-49BC-B9A0-2A49C90D2D2C_1_105_c.jpeg" alt="Patricia Wolf and Paul CaraDonna in the field">
+        <img src="assets/creative/yarrow-patricia-wolf/000021640025.jpg" alt="Field recording session in the meadow">
       </div>
     </div>
   </div>
@@ -721,7 +733,7 @@
         <img src="assets/creative/catalina-industries-holiday-2026/catalina-holiday-shirt-front.jpeg" alt="Catalina Industries — shirt front">
         <img src="assets/creative/catalina-industries-holiday-2026/catalina-holiday-shirt-back.jpeg" alt="Catalina Industries — shirt back">
       </div>
-      <div class="modal-title">Catalina Industries: Cultivating Curiosity &amp; Slow Ecology</div>
+      <div class="modal-title">Cultivating Curiosity</div>
       <div class="modal-body">
         <p>Up in the Santa Catalina Mountains, we've set up a temperature experiment to study the effects of climate change on the solitary bee, <em>Osmia ribifloris</em>, as well as its interactions with its host plant, manzanita.</p>
         <br>
@@ -729,9 +741,17 @@
         <br>
         <p>This project has had us doing a lot of construction and building. We call this enterprise "Catalina Industries".</p>
         <br>
-        <p>We made this as a celebration of the publication of two editorial essays on the practice of ecology: <em>Cultivating Curiosity</em> (CaraDonna et al. 2025) and <em>Slow Ecology</em> (Dorian et al. 2026). We've also been inspired by Norman Maclean's prose in "A River Runs Through It" and Brian Eno and Peter Schmidt's "Oblique Strategies". Give them all a read and ponder your practice.</p>
+        <p>We made this as a celebration of the publication of two editorial essays on the practice of ecology: <a href="https://esajournals.onlinelibrary.wiley.com/doi/10.1002/fee.2863" target="_blank" rel="noopener"><em>Cultivating Curiosity</em></a> (CaraDonna et al. 2025) and <a href="https://esajournals.onlinelibrary.wiley.com/doi/10.1002/fee.70077" target="_blank" rel="noopener"><em>Slow Ecology</em></a> (Dorian et al. 2026). We've also been inspired by Norman Maclean's prose in "A River Runs Through It" and Brian Eno and Peter Schmidt's "Oblique Strategies". Give them all a read and ponder your practice.</p>
         <br>
         <p>(This is also the official "Catalina Industries" 2026 Holiday Shirt.)</p>
+      </div>
+      <div class="modal-images" style="margin-top: 2rem;">
+        <img src="assets/creative/catalina-industries-holiday-2026/02-D39024C0-685A-436F-8D35-EDC2CCE8419E.jpeg" alt="Osmia ribifloris — the study bee">
+        <img src="assets/creative/catalina-industries-holiday-2026/03-B754449B-063B-4D4E-9592-16A7591288EE_1_105_c.jpeg" alt="The temperature experiment in the Catalina Mountains">
+      </div>
+      <div class="modal-images" style="margin-top: 1.5rem;">
+        <img src="assets/creative/catalina-industries-holiday-2026/05-C5CED675-D88F-4B78-94F4-F829D4CD4800_1_105_c.jpeg" alt="Bee nest boxes at dusk">
+        <img src="assets/creative/catalina-industries-holiday-2026/06-D112C9BA-CAE1-45CF-9217-61EA17985B3F_1_105_c.jpeg" alt="Catalina Industries — construction">
       </div>
     </div>
   </div>
@@ -748,7 +768,7 @@
       <div class="modal-body">
         <p>A snapshot of nature, rendered as a star chart.</p>
         <br>
-        <p>On 16–17 July 2021, at 38°57.30 N, 106°59.20 W, 2900 m — in the meadows around Gothic, Colorado — we documented who was interacting with whom. Each star is a species; each line is an observed interaction between a bumble bee and a flowering plant.</p>
+        <p>On 16–17 June 2021, at 38°57.30 N, 106°59.20 W, 2900 m — in the meadows around Gothic, Colorado — we documented who was interacting with whom. Each star is a species; each line is an observed interaction between a bumble bee and a flowering plant.</p>
         <br>
         <p>The result is an ecological constellation: a portrait of a community at a single moment in time.</p>
       </div>
@@ -821,6 +841,17 @@
         document.querySelectorAll('.modal-backdrop.open').forEach(m => closeModal(m));
       }
     });
+
+    // Shuffle tile order on each page load
+    (function shuffleTiles() {
+      const grid = document.querySelector('.design-grid');
+      const tiles = [...grid.children];
+      for (let i = tiles.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
+      }
+      tiles.forEach(tile => grid.appendChild(tile));
+    })();
 
     // Auto-flip front/back tiles — staggered so they don't all flip at once
     document.querySelectorAll('.design-tile.flippable .flip-inner').forEach((inner, i) => {
